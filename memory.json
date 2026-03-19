@@ -1,0 +1,914 @@
+{
+    "base_dirs": [
+        "/var/lib/prometheus/data",
+        "/proc/self",
+        "/var/log/git",
+        "/etc/mysql/mysql.conf.d",
+        "/var/lib/kubelet/pods/5678efgh-5678-efgh-5678-56789abcdef/volumes/kubernetes.io~configmap",
+        "/etc/ssl/private",
+        "/var/cache/bind",
+        "/bin",
+        "/opt/some_other_app",
+        "/etc/proftpd",
+        "/etc/dovecot/conf.d",
+        "/home/user/Downloads",
+        "/proc/self/fd",
+        "/var/lib/kubelet",
+        "/etc/kubernetes/pki",
+        "/var/lib/postgresql/14/main/pg_wal",
+        "/usr/lib/proftpd/proftpd-modules",
+        "/etc/postgresql/14/main",
+        "/etc/apache2/sites-enabled",
+        "/usr/lib/apache2/modules",
+        "/var/lib/docker/containers/1234abcd1234abcd1234abcd1234abcd",
+        "/etc/php/7.4/apache2",
+        "/etc/snmp",
+        "/var/lib/backuppc",
+        "/home/user/Music",
+        "/boot/grub/i386-pc",
+        "/var/lib/docker/overlay2/abcd1234abcd1234abcd1234abcd1234/merged/etc/app",
+        "/var/log/journal",
+        "/usr/share/phpmyadmin",
+        "/usr/share/locale",
+        "/var/www/html/assets/js",
+        "/usr/bin",
+        "/var/lib/docker/overlay2/abcd1234abcd1234abcd1234abcd1234/diff/etc/app",
+        "/boot/grub",
+        "/usr/local/share",
+        "/var/lib/mysql",
+        "/etc/postfix",
+        "/etc/dovecot",
+        "/etc/mysql",
+        "/var/log/zabbix",
+        "/var/lib/kubelet/pods/1234abcd-1234-abcd-1234-123456abcdef/volumes/kubernetes.io~empty-dir",
+        "/etc/kubernetes",
+        "/lib/modules/5.10.0/kernel/fs/ext4",
+        "/lib/x86_64-linux-gnu",
+        "/sbin",
+        "/etc/apache2/sites-available",
+        "/lib/modules/5.10.0/kernel/net/ipv4",
+        "/etc/ssl/certs",
+        "/opt/app/data",
+        "/usr/local/bin",
+        "/home/devuser/Projects/project2",
+        "/var/ftp/pub/download",
+        "/home/user/Documents",
+        "/usr/share/backuppc/bin",
+        "/home/user",
+        "/var/log/backuppc/pc/host2",
+        "/var/spool/postfix",
+        "/home/root",
+        "/root/.ssh",
+        "/var/log/letsencrypt",
+        "/home/devuser/.ssh",
+        "/var/tmp",
+        "/opt/app",
+        "/boot",
+        "/var/www/html/assets/css",
+        "/usr/lib/modules/5.10.0",
+        "/var/lib/postgresql/14/main/base",
+        "/var/log/bind9",
+        "/etc/backuppc",
+        "/etc/docker",
+        "/var/log/apache2",
+        "/usr/lib/modules",
+        "/home/devuser/Projects/project1/output",
+        "/var/log/audit",
+        "/etc/apt",
+        "/etc/apache2",
+        "/etc/grafana",
+        "/boot/grub/themes",
+        "/home/devuser/Projects/project1/data",
+        "/etc/bind",
+        "/etc/systemd/system",
+        "/var/log/backuppc/pc/host1",
+        "/var/log/proftpd",
+        "/lib/modules/kernel/net",
+        "/etc/ssh",
+        "/etc",
+        "/home/user/Videos",
+        "/usr/share/zabbix/externalscripts",
+        "/usr/lib/python3.9",
+        "/etc/kubernetes/manifests",
+        "/usr/share/man/man1",
+        "/etc/cron.d",
+        "/usr/lib/cgi-bin",
+        "/etc/network",
+        "/usr/share/zabbix/alertscripts",
+        "/home/user/Pictures",
+        "/home/devuser",
+        "/proc/1",
+        "/var/log/mysql",
+        "/etc/zabbix",
+        "/proc/sys/net/ipv4",
+        "/var/log",
+        "/var/ftp/pub/upload",
+        "/var/mail/vmail/example.com/user2",
+        "/tmp",
+        "/var/lib/grafana",
+        "/var/log/nginx",
+        "/usr/share/man/man5",
+        "/usr/local/etc",
+        "/etc/php/8.1/apache2",
+        "/var/mail/vmail/example.com/user1",
+        "/var/www/html/uploads",
+        "/etc/proftpd/conf.d",
+        "/home/devuser/Projects/project1",
+        "/dev",
+        "/usr/share/phpmyadmin/tmp/sessions",
+        "/etc/prometheus",
+        "/usr/sbin",
+        "/root",
+        "/var/lib/postgresql/14/main/global",
+        "/usr/share/doc",
+        "/var/www/html",
+        "/home/devuser/Projects/project2/node_modules/express",
+        "/var/cache/apache2/mod_cache_disk",
+        "/home/devuser/Projects/project1/utils",
+        "/var/run",
+        "/var/lib/postgresql/14/main/pg_xact",
+        "/home/root/.ssh",
+        "/etc/letsencrypt/live/example.com",
+        "/etc/mysql/conf.d"
+    ],
+    "file_patterns": {
+        "/bin": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/boot/grub": [
+            ".cfg",
+            ".cfg",
+            ".cfg",
+            ".cfg"
+        ],
+        "/boot": [
+            "no_extension",
+            ".img",
+            "no_extension",
+            "no_extension",
+            ".img",
+            "no_extension"
+        ],
+        "/dev": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            ".conf",
+            ".conf",
+            ".conf",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            ".conf",
+            ".conf",
+            ".conf",
+            "no_extension"
+        ],
+        "/etc/network": [
+            "no_extension",
+            "no_extension",
+            ".conf",
+            "no_extension",
+            "no_extension",
+            ".conf"
+        ],
+        "/etc/apt": [
+            ".list",
+            ".list"
+        ],
+        "/etc/ssh": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc/systemd/system": [
+            ".target",
+            ".target",
+            ".service",
+            ".socket",
+            ".service",
+            ".timer",
+            ".target",
+            ".target",
+            ".service",
+            ".socket",
+            ".service",
+            ".timer"
+        ],
+        "/lib/modules/5.10.0/kernel/net/ipv4": [
+            ".ko",
+            ".ko"
+        ],
+        "/lib/modules/5.10.0/kernel/fs/ext4": [
+            ".ko",
+            ".ko"
+        ],
+        "/proc/1": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/proc/sys/net/ipv4": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/root": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/root/.ssh": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/sbin": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/tmp": [
+            ".log",
+            ".sock",
+            "no_extension",
+            "no_extension",
+            ".log",
+            ".log",
+            ".sock",
+            "no_extension",
+            "no_extension",
+            ".log"
+        ],
+        "/usr/bin": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/usr/lib/python3.9": [
+            ".py",
+            ".py"
+        ],
+        "/usr/local/bin": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/usr/local/etc": [
+            ".conf",
+            ".conf"
+        ],
+        "/usr/share/doc": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/usr/share/man/man1": [
+            ".gz",
+            ".gz"
+        ],
+        "/var/log": [
+            ".log",
+            "no_extension",
+            "no_extension",
+            ".log",
+            "no_extension",
+            "no_extension",
+            ".log",
+            ".log",
+            ".log",
+            "no_extension",
+            ".log",
+            ".log",
+            "no_extension",
+            "no_extension",
+            ".log",
+            ".log",
+            ".log",
+            ".err",
+            ".log",
+            "no_extension",
+            "no_extension",
+            ".log",
+            "no_extension",
+            "no_extension",
+            ".log",
+            ".log",
+            ".log",
+            "no_extension",
+            ".log",
+            ".log",
+            "no_extension",
+            "no_extension",
+            ".log",
+            ".log",
+            ".log",
+            ".err"
+        ],
+        "/var/run": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/var/tmp": [
+            ".tmp",
+            ".tmp"
+        ],
+        "/etc/apache2": [
+            ".conf",
+            ".conf",
+            "no_extension",
+            ".conf",
+            ".conf",
+            "no_extension"
+        ],
+        "/etc/apache2/sites-available": [
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf"
+        ],
+        "/etc/apache2/sites-enabled": [
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf"
+        ],
+        "/etc/letsencrypt/live/example.com": [
+            ".pem",
+            ".pem",
+            ".pem",
+            ".pem",
+            ".pem",
+            ".pem",
+            ".pem",
+            ".pem"
+        ],
+        "/var/www/html": [
+            ".html",
+            ".php",
+            ".css",
+            ".js",
+            ".html",
+            ".php",
+            ".css",
+            ".js"
+        ],
+        "/var/www/html/assets/css": [
+            ".css",
+            ".css"
+        ],
+        "/var/www/html/assets/js": [
+            ".js",
+            ".js"
+        ],
+        "/var/www/html/uploads": [
+            ".jpg",
+            ".png",
+            ".png",
+            ".jpg",
+            ".jpg",
+            ".png",
+            ".png",
+            ".jpg"
+        ],
+        "/var/log/apache2": [
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/var/log/letsencrypt": [
+            ".log",
+            ".log"
+        ],
+        "/usr/lib/apache2/modules": [
+            ".so",
+            ".so",
+            ".so",
+            ".so"
+        ],
+        "/var/cache/apache2/mod_cache_disk": [
+            ".db",
+            ".db"
+        ],
+        "/etc/docker": [
+            ".json",
+            ".json"
+        ],
+        "/var/lib/docker/containers/1234abcd1234abcd1234abcd1234abcd": [
+            ".json",
+            ".json",
+            ".json",
+            ".json"
+        ],
+        "/var/lib/docker/overlay2/abcd1234abcd1234abcd1234abcd1234/diff/etc/app": [
+            ".yaml",
+            ".yaml"
+        ],
+        "/var/lib/docker/overlay2/abcd1234abcd1234abcd1234abcd1234/merged/etc/app": [
+            ".yaml",
+            ".yaml"
+        ],
+        "/var/log/journal": [
+            ".journal",
+            ".journal"
+        ],
+        "/var/log/nginx": [
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/var/log/mysql": [
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/var/log/audit": [
+            ".log",
+            ".log"
+        ],
+        "/etc/kubernetes": [
+            ".conf",
+            ".conf"
+        ],
+        "/etc/kubernetes/manifests": [
+            ".yaml",
+            ".yaml",
+            ".yaml",
+            ".yaml",
+            ".yaml",
+            ".yaml"
+        ],
+        "/etc/kubernetes/pki": [
+            ".crt",
+            ".crt",
+            ".key",
+            ".crt",
+            ".crt",
+            ".key"
+        ],
+        "/var/lib/kubelet": [
+            ".yaml",
+            ".yaml"
+        ],
+        "/var/lib/kubelet/pods/1234abcd-1234-abcd-1234-123456abcdef/volumes/kubernetes.io~empty-dir": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/var/lib/kubelet/pods/5678efgh-5678-efgh-5678-56789abcdef/volumes/kubernetes.io~configmap": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/home/user/Documents": [
+            ".txt",
+            ".txt"
+        ],
+        "/home/user": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/home/root": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/home/root/.ssh": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/lib/x86_64-linux-gnu": [
+            ".6",
+            ".2",
+            ".6",
+            ".6",
+            ".2",
+            ".6"
+        ],
+        "/opt/app": [
+            ".yaml",
+            ".yaml"
+        ],
+        "/proc/self": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/home/devuser": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/home/devuser/.ssh": [
+            "no_extension",
+            "no_extension"
+        ],
+        "/home/devuser/Projects/project1": [
+            ".py",
+            ".py"
+        ],
+        "/home/devuser/Projects/project1/utils": [
+            ".py",
+            ".py"
+        ],
+        "/home/devuser/Projects/project1/data": [
+            ".csv",
+            ".csv"
+        ],
+        "/home/devuser/Projects/project1/output": [
+            ".json",
+            ".json"
+        ],
+        "/home/devuser/Projects/project2": [
+            ".js",
+            ".json",
+            ".js",
+            ".json"
+        ],
+        "/home/devuser/Projects/project2/node_modules/express": [
+            ".js",
+            ".js"
+        ],
+        "/var/log/git": [
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/etc/bind": [
+            ".conf",
+            ".options",
+            ".local",
+            ".default-zones",
+            ".conf",
+            ".options",
+            ".local",
+            ".default-zones"
+        ],
+        "/var/log/bind9": [
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/usr/sbin": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc/backuppc": [
+            ".pl",
+            ".pl"
+        ],
+        "/var/log/backuppc/pc/host1": [
+            ".log",
+            ".log"
+        ],
+        "/var/log/backuppc/pc/host2": [
+            ".log",
+            ".log"
+        ],
+        "/usr/share/backuppc/bin": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc/zabbix": [
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf"
+        ],
+        "/etc/snmp": [
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf"
+        ],
+        "/var/log/zabbix": [
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/etc/prometheus": [
+            ".yml",
+            ".yml"
+        ],
+        "/etc/grafana": [
+            ".ini",
+            ".ini"
+        ],
+        "/etc/mysql/mysql.conf.d": [
+            ".cnf",
+            ".cnf",
+            ".cnf",
+            ".cnf"
+        ],
+        "/etc/mysql/conf.d": [
+            ".cnf",
+            ".cnf"
+        ],
+        "/var/lib/mysql": [
+            "no_extension",
+            "no_extension",
+            ".index",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            ".index",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc/postgresql/14/main": [
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf"
+        ],
+        "/etc/proftpd": [
+            ".conf",
+            ".conf",
+            ".passwd",
+            "no_extension",
+            ".conf",
+            ".conf",
+            ".passwd",
+            "no_extension"
+        ],
+        "/etc/proftpd/conf.d": [
+            ".conf",
+            ".conf"
+        ],
+        "/var/log/proftpd": [
+            ".log",
+            ".log",
+            ".log",
+            ".log"
+        ],
+        "/usr/lib/proftpd/proftpd-modules": [
+            ".so",
+            ".so",
+            ".so",
+            ".so"
+        ],
+        "/etc/ssl/certs": [
+            ".crt",
+            ".crt",
+            ".crt",
+            ".crt"
+        ],
+        "/etc/ssl/private": [
+            ".key",
+            ".key",
+            ".key",
+            ".key"
+        ],
+        "/etc/postfix": [
+            ".cf",
+            ".cf",
+            "no_extension",
+            "no_extension",
+            ".cf",
+            ".cf",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc/dovecot": [
+            ".conf",
+            ".conf"
+        ],
+        "/etc/dovecot/conf.d": [
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf",
+            ".conf"
+        ],
+        "/var/spool/postfix": [
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension",
+            "no_extension"
+        ],
+        "/etc/php/7.4/apache2": [
+            ".ini",
+            ".ini"
+        ],
+        "/etc/php/8.1/apache2": [
+            ".ini",
+            ".ini"
+        ],
+        "/etc/mysql": [
+            ".cnf",
+            ".cnf"
+        ],
+        "/usr/share/phpmyadmin": [
+            ".php",
+            ".php"
+        ],
+        "/etc/cron.d": [
+            "no_extension",
+            "no_extension"
+        ]
+    }
+}

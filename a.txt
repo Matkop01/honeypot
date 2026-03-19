@@ -1,0 +1,66 @@
+[2024-12-25 11:57:43.500890] Successful login: root:root
+[2024-12-25 11:57:56.443406] root : ls 
+[2024-12-25 11:58:00.471492] root : ls /bin 
+[2024-12-25 11:59:14.121124] Successful login: root:root
+[2024-12-25 11:59:27.111704] root : ls 
+[2024-12-25 11:59:30.427635] root : ls/bin 
+[2024-12-25 11:59:39.529506] root : ls /bin 
+[2024-12-25 12:00:33.859998] Successful login: root:root
+[2024-12-25 12:00:48.031371] root : ls 
+[2024-12-25 12:00:52.899819] root : ls /bin 
+[2024-12-25 12:02:05.332594] Successful login: root:root
+[2024-12-25 12:02:18.836782] root : ls 
+[2024-12-25 12:02:22.867780] root : ls /bin 
+[2024-12-25 12:02:36.328705] root : ls /etc 
+[2024-12-25 12:31:54.664547] Successful login: root:root
+[2024-12-25 12:32:11.466574] root : ls 
+[2024-12-25 12:32:40.205539] root : nano text.txt 
+[2024-12-25 12:32:48.607219] Edited file: text.txt with content:
+sdcvsdvckjwdf
+wdfhjwfghjwehfwef
+[2025-01-14 11:45:28.644827] Successful login: root:root
+[2025-01-14 11:47:44.296730] Successful login: root:root
+[2025-01-14 12:03:22.979913] Successful login: root:root
+[2025-01-14 12:03:40.279115] root : echo ukazka 
+[2025-01-14 12:10:03.316368] root : pwd 
+[2025-01-14 12:11:56.690936] Successful login: root:root
+[2025-01-14 12:12:10.237310] root : ls 
+[2025-01-14 12:12:23.385059] root : cd /bin 
+[2025-01-14 12:12:31.355768] root : cd bin 
+[2025-01-14 12:12:41.151596] root : cd /root/bin 
+[2025-01-14 12:12:52.027865] root : cd /bin 
+[2025-01-14 12:12:57.957289] root : ls 
+[2025-01-14 12:13:31.064425] root : cd /boot 
+[2025-01-14 12:14:41.384124] Successful login: root:root
+[2025-01-14 12:15:01.467336] root : cd /bin 
+[2025-01-14 12:16:06.892829] Successful login: root:root
+[2025-01-14 12:16:33.743284] root : cd /bin 
+[2025-01-14 12:17:00.216562] root : whoami 
+[2025-01-14 12:19:56.643837] Successful login: root:root
+[2025-01-14 12:20:29.187629] root : cd /bin 
+[2025-01-14 12:21:25.279863] Successful login: root:root
+[2025-01-14 12:21:42.267505] root : cd /bin 
+[2025-03-07 09:01:21.337993] Successful login: root:root
+[2025-03-07 09:02:58.268635] Successful login: root:root
+[2025-03-07 09:03:18.785818] root : ls 
+[2025-03-07 09:03:21.313642] root : cd 
+[2025-03-07 09:03:30.017387] root : cd /bin 
+[2025-03-07 09:03:32.952523] root : ls 
+[2025-03-07 09:05:34.760757] Successful login: root:root
+[2025-03-07 09:05:59.414329] root : ls 
+[2025-03-07 09:06:06.116905] root : cd /bin 
+[2025-03-07 09:06:10.066016] root : ls 
+[2025-03-07 09:06:44.244145] root : ls/bin 
+[2025-03-07 09:07:54.878351] Successful login: root:root
+[2025-03-07 09:08:08.673188] root : ls 
+[2025-03-07 09:08:25.284791] root : ls bin 
+[2025-03-07 09:08:34.357263] root : cd /bin 
+[2025-03-07 09:08:40.330006] root : ls 
+[2025-03-07 09:12:36.493483] Successful login: root:root
+[2025-03-07 09:12:51.459492] root : ls 
+[2025-03-07 09:13:00.089996] root : cd /bin 
+[2025-03-07 09:13:02.740568] root : ls 
+[2025-03-07 09:13:07.205147] root : cd 
+[2025-03-07 09:14:57.885519] Successful login: root:root
+[2025-03-07 09:16:22.445910] root : cd /bin 
+[2025-03-07 09:16:26.214071] root : cd ... 
